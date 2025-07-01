@@ -73,7 +73,7 @@
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
-    <PostBuildEvent>XCOPY "$(ProjectDir)\..\FinishIt\*.*" "H:\SteamLibrary\steamapps\common\RimWorld\Mods\FinishIt" /Y /I /E</PostBuildEvent>
+    <PostBuildEvent>XCOPY "$(ProjectDir)\..\FinishIt\*.*" "G:\SteamLibrary\steamapps\common\RimWorld\Mods\FinishIt" /Y /I /E</PostBuildEvent>
   </PropertyGroup>
   <ItemGroup>
     <Publicize Include="Assembly-CSharp" />

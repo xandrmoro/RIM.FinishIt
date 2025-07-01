@@ -10,7 +10,7 @@ namespace FinishIt
     [HarmonyPatch(typeof(WorkGiver_Scanner), nameof(WorkGiver_Scanner.GetPriority), new Type[] { typeof(Pawn), typeof(TargetInfo) })]
     public class WorkGiver_Dobill_GetPriority_Patch
     {
-        static bool Prefix(ref float __result, WorkGiver_Scanner __instance, Pawn pawn, TargetInfo t)
+        public static bool Prefix(ref float __result, WorkGiver_Scanner __instance, Pawn pawn, TargetInfo t)
         {
             if (__instance is WorkGiver_DoBill && t.Thing is Building_WorkTable table)
             {

@@ -9,7 +9,7 @@ namespace FinishIt
     [HarmonyPatch(typeof(WorkGiver_DoBill), nameof(WorkGiver_DoBill.StartOrResumeBillJob))]
     public class WorkGiver_DoBill_StartOrResumeBillJob_Patch
     {
-        static bool Prefix(ref Job __result, Pawn pawn, IBillGiver giver)
+        public static bool Prefix(ref Job __result, Pawn pawn, IBillGiver giver)
         {
             if (giver is Building_WorkTable table)
             {
