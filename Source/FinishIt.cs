@@ -15,7 +15,7 @@ namespace FinishIt
         {
             Settings = GetSettings<Settings>();
 
-            new Harmony(Content.PackageIdPlayerFacing).PatchAll();
+            new Harmony(Content.PackageIdPlayerFacing).PatchAll(typeof(FinishIt).Assembly);
         }
 
         public override void WriteSettings()
